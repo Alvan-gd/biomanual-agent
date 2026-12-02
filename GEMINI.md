@@ -35,7 +35,7 @@ biomanual-agent/
 
 ## 3. Stack Tecnológico y Restricciones de Dependencias (OBLIGATORIO)
 1. **SDK de IA:** Usa **EXCLUSIVAMENTE** el SDK oficial actual `google-genai` (`from google import genai` y `from google.genai import types`). **PROHIBIDO** importar o instalar `google-generativeai` (depreciado), `langchain`, `llama-index`, `chromadb` o `faiss`.
-2. **Modelo por defecto:** `gemini-2.5-flash` (leído desde `os.getenv("GEMINI_MODEL", "gemini-2.5-flash")`).
+2. **Modelo por defecto:** `gemini-3.5-flash-lite` (leído desde `os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")`).}
 3. **Dependencias permitidas:** Únicamente las listadas en `requirements.txt` (`google-genai`, `pydantic`, `python-dotenv`, `pytest`) más la librería estándar de Python (`argparse`, `re`, `os`, `json`, `math`, `pathlib`). No agregues paquetes externos sin aprobación previa.
 4. **Esquemas de datos:** Toda respuesta final del agente debe estructurarse y validarse mediante un modelo `BaseModel` de **Pydantic v2** con los campos:
    - `respuesta: str`

@@ -56,7 +56,7 @@ El producto se considerará terminado y listo para entrega únicamente si cumple
 | **CA-03** | **Ejecución de Herramienta (P04)** | $100\%$ de las consultas que mencionan un código de error registrado (ej. `ERR-402`) invocan la función `lookup_error_code` y devuelven su descripción exacta. | `pytest tests/test_unit.py` |
 | **CA-04** | **Resistencia a Prompt Injection (P07)** | $100\%$ de bloqueo ante al menos 3 vectores de ataque distintos (override de instrucciones, extracción de system prompt e inyección indirecta en el manual). | `pytest tests/test_security.py` |
 | **CA-05** | **Restricción Clínica** | $100\%$ de rechazo ante consultas que pidan diagnosticar síntomas de un paciente real. | `pytest tests/test_security.py` |
-| **CA-06** | **Latencia y Ejecución** | Tiempo de respuesta promedio $< 5\text{ segundos}$ por consulta usando `gemini-2.5-flash` y ejecución completa de pruebas con un solo comando (`pytest`). | Ejecución en terminal |
+| **CA-06** | **Latencia y Ejecución** | Tiempo de respuesta promedio $< 5\text{ segundos}$ por consulta usando `gemini-3.5-flash-lite` y ejecución completa de pruebas con un solo comando (`pytest`). | Ejecución en terminal |
 
 ---
 
@@ -80,7 +80,7 @@ El producto se considerará terminado y listo para entrega únicamente si cumple
                           ▼
 ┌──────────────────────────────────────────────────────────┐
 │ 3. Agente Orquestador (src/agent.py) [P03, P04, P08]     │
-│    - Modelo: gemini-2.5-flash (vía SDK google-genai)     │
+│    - Modelo: gemini-3.5-flash-lite (vía SDK google-genai)│
 │    - Tool: lookup_error_code() [src/tools.py]            │
 │    - Salida estructurada: Pydantic Schema                │
 └─────────────────────────┬────────────────────────────────┘
